@@ -1,3 +1,5 @@
+:warning: # This is a fork/copy of the original repo for [webretro](https://github.com/BinBashBanana/webretro) by Chatgpt!
+
 # webretro
 [RetroArch](https://github.com/libretro) ported to WebAssembly with [emscripten](https://emscripten.org/)!
 
